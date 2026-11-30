@@ -1,0 +1,1 @@
+{"operation": "create", "target_addresses": ["aws_s3_bucket.stagingtest1_bk00", "aws_s3_bucket_public_access_block.stagingtest1_bk00_public_access_block", "aws_s3_bucket_server_side_encryption_configuration.stagingtest1_bk00_sse"]}
