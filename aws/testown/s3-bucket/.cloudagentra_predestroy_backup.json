@@ -1,1 +1,1 @@
-{"main.tf": "", "outputs.tf": ""}
+{"main.tf": "resource \"aws_s3_bucket\" \"test_bucket\" {\n  bucket = \"test-bucket-gowri-20261201\"\n\n  tags = {\n    Name = \"test-bucket-gowri-20261201\"\n  }\n}\n\nresource \"aws_s3_bucket_public_access_block\" \"test_bucket_public_access_block\" {\n  bucket = aws_s3_bucket.test_bucket.id\n\n  block_public_acls       = true\n  ignore_public_acls      = true\n  block_public_policy     = true\n  restrict_public_buckets = true\n}", "outputs.tf": ""}
