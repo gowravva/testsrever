@@ -1,0 +1,1 @@
+{"operation": "create", "target_addresses": ["aws_cloudfront_origin_access_control.site_oac"]}
