@@ -1,1 +1,1 @@
-{"operation": "create", "target_addresses": ["aws_s3_bucket.test_bucket", "aws_s3_bucket_public_access_block.test_bucket_public_access_block"]}
+{"operation": "create", "target_addresses": ["aws_s3_bucket.bucket_gowri_test202612", "aws_s3_bucket_public_access_block.bucket_gowri_test202612_public_access_block"]}
