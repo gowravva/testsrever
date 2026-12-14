@@ -1,3 +1,40 @@
+resource "aws_s3_bucket" "cost_testbucket14" {
+  bucket        = "cost-testbucket14"
+  force_destroy = true
+
+  tags = {
+    Name  = "cost-testbucket14"
+    Stack = "s3-bucket"
+  }
+}
+
+resource "aws_s3_bucket_public_access_block" "cost_testbucket14_public_access_block" {
+  bucket = aws_s3_bucket.cost_testbucket14.id
+
+  block_public_acls       = true
+  block_public_policy     = true
+  ignore_public_acls      = true
+  restrict_public_buckets = true
+}
+
+resource "aws_s3_bucket_server_side_encryption_configuration" "cost_testbucket14_sse" {
+  bucket = aws_s3_bucket.cost_testbucket14.id
+
+  rule {
+    apply_server_side_encryption_by_default {
+      sse_algorithm = "AES256"
+    }
+  }
+}
+
+output "cost_testbucket14_id" {
+  value = aws_s3_bucket.cost_testbucket14.id
+}
+
+output "cost_testbucket14_arn" {
+  value = aws_s3_bucket.cost_testbucket14.arn
+}
+
 resource "aws_s3_bucket" "test_bucket" {
   bucket = "test-bucket-gowri-20261201"
 
@@ -23,9 +60,6 @@ resource "aws_s3_bucket" "bucket_gowri_test202612" {
   }
 }
 
-# Note: aws_s3_bucket_public_access_block has no name argument, so the requested
-# name "bucket-gowri-test202612-public-access-block" is used only as the resource's
-# local label. The block is identified in AWS by the bucket it is attached to.
 resource "aws_s3_bucket_public_access_block" "bucket_gowri_test202612_public_access_block" {
   bucket = aws_s3_bucket.bucket_gowri_test202612.id
 
