@@ -1,1 +1,1 @@
-{"operation": "create", "target_addresses": ["aws_s3_bucket.testing_b001", "aws_s3_bucket_public_access_block.testing_b001_public_access_block", "aws_s3_bucket_server_side_encryption_configuration.testing_b001_sse"]}
+{"operation": "create", "target_addresses": ["aws_s3_bucket.testing_bk345", "aws_s3_bucket_public_access_block.testing_bk345_public_access_block", "aws_s3_bucket_server_side_encryption_configuration.testing_bk345_sse"]}
